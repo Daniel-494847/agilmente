@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-vOpPym5n.js`).then(o=>o.Dashboard)}];export{t as DASHBOARD_ROUTES};
